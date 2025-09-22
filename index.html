@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Sign Transliterator - SIH 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-language"></i>
+                    <h1>Street Sign Transliterator</h1>
+                </div>
+                <div class="header-controls">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="sih-badge">SIH 2025</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h2>Transform Street Signs Across Languages</h2>
+                <p>Upload or capture street sign images and get instant transliterations in multiple languages</p>
+            </section>
+
+            <section class="upload-section">
+                <div class="upload-container">
+                    <div class="upload-options">
+                        <button class="upload-btn camera-btn" id="cameraBtn">
+                            <i class="fas fa-camera"></i>
+                            <span>Take Photo</span>
+                        </button>
+                        <button class="upload-btn file-btn" id="fileBtn">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload Image</span>
+                        </button>
+                    </div>
+                    
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                    
+                    <div class="camera-container" id="cameraContainer" style="display: none;">
+                        <video id="video" autoplay></video>
+                        <div class="camera-controls">
+                            <button class="capture-btn" id="captureBtn">
+                                <i class="fas fa-camera"></i>
+                                Capture
+                            </button>
+                            <button class="close-camera-btn" id="closeCameraBtn">
+                                <i class="fas fa-times"></i>
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <canvas id="canvas" style="display: none;"></canvas>
+                </div>
+            </section>
+
+            <section class="preview-section" id="previewSection" style="display: none;">
+                <div class="image-preview">
+                    <h3>Captured Image</h3>
+                    <img id="previewImage" alt="Preview">
+                    <button class="process-btn" id="processBtn">
+                        <i class="fas fa-cog"></i>
+                        Process Image
+                    </button>
+                </div>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-container">
+                    <h3>Transliteration Results</h3>
+                    <div class="language-tabs">
+                        <button class="lang-tab active" data-lang="hindi">Hindi</button>
+                        <button class="lang-tab" data-lang="english">English</button>
+                        <button class="lang-tab" data-lang="tamil">Tamil</button>
+                        <button class="lang-tab" data-lang="bengali">Bengali</button>
+                    </div>
+                    <div class="result-content">
+                        <div class="detected-text">
+                            <h4>Detected Text:</h4>
+                            <p id="detectedText">Sample street sign text detected from image</p>
+                        </div>
+                        <div class="transliterated-text">
+                            <h4>Transliterated Text:</h4>
+                            <p id="transliteratedText">Sample transliterated text in selected language</p>
+                            <button class="copy-btn" id="copyBtn">
+                                <i class="fas fa-copy"></i>
+                                Copy Text
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features-section">
+                <h3>Key Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-eye"></i>
+                        <h4>Text Recognition</h4>
+                        <p>Advanced OCR technology to extract text from street signs</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-language"></i>
+                        <h4>Multi-language Support</h4>
+                        <p>Supports transliteration between major Indian languages</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>Mobile Friendly</h4>
+                        <p>Optimized for mobile devices with camera integration</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h4>Real-time Processing</h4>
+                        <p>Fast and accurate transliteration results</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Street Sign Transliterator - SIH 2025 Hackathon Project</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
